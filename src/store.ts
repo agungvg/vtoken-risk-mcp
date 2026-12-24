@@ -51,4 +51,9 @@ export class JsonStore {
 }
 
 export const defaultStorePath = () =>
-  process.env.VTOKEN_STORE ?? new URL("../data/store.json", import.meta.url).pathname;
+  process.env.VTOKEN_STORE ??
+  // Serverless filesystems are read-only except /tmp (ephemeral:
+  // alert history does not survive cold starts there — see docs).
+  (process.env.VERCEL
+    ? "/tmp/vtoken-store.json"
+    : new URL("../data/store.json", import.meta.url).pathname);

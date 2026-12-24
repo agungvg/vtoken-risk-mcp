@@ -73,6 +73,40 @@ Claude Code / generic MCP client config:
 }
 ```
 
+## Hosted endpoint (M2): status page + REST + MCP over HTTP
+
+```bash
+npm run build && npm start   # PORT env, default 8787
+# or: npm run serve          # same, via tsx, no build step
+```
+
+One process serves the status page (`GET /`, all 7 vTokens with
+flags/scores and an honest data timestamp), the REST API below, and
+MCP over stateless streamable HTTP (`POST /mcp`). The cache pre-warms
+on boot and revalidates in the background (stale-while-revalidate),
+so requests never pay the ~30s cold upstream fetch once warm.
+
+Deploy-ready for Vercel free tier (`api/index.ts` + `vercel.json`):
+import the repo in Vercel and deploy — no env vars required.
+Serverless caveats (cold starts, ephemeral alert store) and the
+durable Node-server setup are in [docs/self-host.md](docs/self-host.md).
+
+### Alerts (Telegram + Discord)
+
+Flag changes from the snapshot loop notify Telegram/Discord.
+Dry-run is the default; set channel env vars and
+`ALERTS_DRY_RUN=false` to send for real:
+
+```bash
+SNAPSHOT_INTERVAL_MIN=60 TELEGRAM_BOT_TOKEN=... TELEGRAM_CHAT_ID=... \
+DISCORD_WEBHOOK_URL=... npm start
+npm run cli -- notify-test   # sample alert, dry-run unless disabled
+```
+
+Docs: [self-host](docs/self-host.md) ·
+[tool & API reference](docs/tool-reference.md) ·
+[risk methodology](docs/risk-methodology.md)
+
 ## REST API
 
 ```bash
