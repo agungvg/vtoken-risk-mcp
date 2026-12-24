@@ -1,0 +1,267 @@
+{
+  "vDOT": {
+    "id": "vDOT",
+    "apy": "3.06",
+    "apyBase": "3.06",
+    "apyReward": "0.00",
+    "tvl": 4663720.005873643,
+    "tvm": 8374444.927848035,
+    "totalIssuance": 4997415.385547153,
+    "holders": 8194,
+    "holdersList": [
+      {
+        "name": "vDOT",
+        "holders": 3090,
+        "unique_id": "asset_registry/9658598ef1eace56a0662d4a067a260e42b36f2a",
+        "network": "bifrost",
+        "url": "https://bifrost.subscan.io/custom_token?unique_id=asset_registry/9658598ef1eace56a0662d4a067a260e42b36f2a"
+      },
+      {
+        "name": "vDOT",
+        "holders": 539,
+        "unique_id": "standard_assets/29085784439601774464560083082574142143",
+        "network": "moonbeam",
+        "url": "https://moonbeam.subscan.io/assets/29085784439601774464560083082574142143"
+      },
+      {
+        "name": "vDOT",
+        "holders": 244,
+        "unique_id": "standard_assets/18446744073709551624",
+        "network": "astar",
+        "url": "https://astar.subscan.io/assets/18446744073709551624"
+      },
+      {
+        "name": "vDOT",
+        "holders": 2430,
+        "unique_id": "15",
+        "network": "hydration",
+        "url": "https://hydration-explorer.neckwork.net/asset/15"
+      },
+      {
+        "name": "vDOT",
+        "holders": 1765,
+        "unique_id": "69",
+        "network": "hydration",
+        "url": "https://hydration-explorer.neckwork.net/asset/69"
+      },
+      {
+        "name": "vDOT",
+        "holders": 126,
+        "unique_id": "1005",
+        "network": "hydration",
+        "url": "https://hydration-explorer.neckwork.net/asset/1005"
+      }
+    ]
+  },
+  "vASTR": {
+    "id": "vASTR",
+    "apy": "8.50",
+    "apyBase": "8.50",
+    "apyReward": "0.00",
+    "tvl": 130023.50242817118,
+    "tvm": 36007217.4299291,
+    "totalIssuance": 24285469.91922771,
+    "holders": 14488,
+    "holdersList": [
+      {
+        "name": "vASTR",
+        "holders": 499,
+        "unique_id": "asset_registry/fd895658dd6eabfd9019f65834efc4c63b6904c8",
+        "network": "bifrost",
+        "url": "https://bifrost.subscan.io/custom_token?unique_id=asset_registry/fd895658dd6eabfd9019f65834efc4c63b6904c8"
+      },
+      {
+        "name": "vASTR",
+        "holders": 83,
+        "unique_id": "standard_assets/114018676402354620972806895487280206446",
+        "network": "moonbeam",
+        "url": "https://moonbeam.subscan.io/assets/114018676402354620972806895487280206446"
+      },
+      {
+        "name": "vASTR",
+        "holders": 1663,
+        "unique_id": "standard_assets/18446744073709551632",
+        "network": "astar",
+        "url": "https://astar.subscan.io/assets/18446744073709551632"
+      },
+      {
+        "name": "vASTR",
+        "holders": 163,
+        "unique_id": "33",
+        "network": "hydration",
+        "url": "https://hydration-explorer.neckwork.net/asset/33"
+      },
+      {
+        "name": "vASTR",
+        "holders": 79,
+        "network": "Astar zkEVM",
+        "url": "https://astar-zkevm.explorer.startale.com/token/0x7746ef546d562b443AE4B4145541a3b1a3D75717"
+      },
+      {
+        "name": "vASTR",
+        "holders": "12001",
+        "network": "Astar Soneium",
+        "url": "https://soneium.blockscout.com/token/0x60336f9296C79dA4294A19153eC87F8E52158e5F"
+      }
+    ]
+  },
+  "vGLMR": {
+    "id": "vGLMR",
+    "apy": "0.00",
+    "apyBase": "0.00",
+    "apyReward": "0.00",
+    "tvl": 1108.610105481483,
+    "tvm": 611984.6014250529,
+    "totalIssuance": 472854.7251362278,
+    "holders": 604,
+    "holdersList": [
+      {
+        "name": "vGLMR",
+        "holders": 331,
+        "unique_id": "asset_registry/d19067d9b9e97791072b1481c16faba85545b9c3",
+        "network": "bifrost",
+        "url": "https://bifrost.subscan.io/custom_token?unique_id=asset_registry/d19067d9b9e97791072b1481c16faba85545b9c3"
+      },
+      {
+        "name": "vGLMR",
+        "holders": 269,
+        "unique_id": "standard_assets/204507659831918931608354793288110796652",
+        "network": "moonbeam",
+        "url": "https://moonbeam.subscan.io/assets/204507659831918931608354793288110796652"
+      },
+      {
+        "name": "vGLMR",
+        "holders": 4,
+        "unique_id": "standard_assets/18446744073709551637",
+        "network": "astar",
+        "url": "https://astar.subscan.io/assets/18446744073709551637"
+      }
+    ]
+  },
+  "vMOVR": {
+    "id": "vMOVR",
+    "apy": "0.00",
+    "apyBase": "0.00",
+    "apyReward": "0.00",
+    "tvl": 1587.0658624061625,
+    "tvm": 17321.319098566575,
+    "totalIssuance": 10713.40276210447,
+    "holders": 172,
+    "holdersList": [
+      {
+        "name": "vMOVR",
+        "holders": 142,
+        "unique_id": "vMOVR",
+        "network": "bifrost-kusama",
+        "url": "https://bifrost-kusama-subscan.bifrost.io"
+      },
+      {
+        "name": "vMOVR",
+        "holders": 30,
+        "unique_id": "standard_assets/203223821023327994093278529517083736593",
+        "network": "moonriver",
+        "url": "https://moonriver.subscan.io/assets/203223821023327994093278529517083736593"
+      }
+    ]
+  },
+  "vBNC": {
+    "id": "vBNC",
+    "apy": "1.06",
+    "apyBase": "1.06",
+    "apyReward": "0.00",
+    "tvl": 193716.56640157852,
+    "tvm": 24929678.631749034,
+    "totalIssuance": 20522527.668329034,
+    "holders": 1622,
+    "holdersList": [
+      {
+        "name": "vBNC",
+        "holders": 1621,
+        "unique_id": "asset_registry/db1fcf649a4261df9eee50712d069dceec582e98",
+        "network": "bifrost",
+        "url": "https://bifrost.subscan.io/custom_token?unique_id=asset_registry/db1fcf649a4261df9eee50712d069dceec582e98"
+      },
+      {
+        "name": "vBNC",
+        "holders": 1,
+        "unique_id": "standard_assets/66249247788835743307843320271452141931",
+        "network": "moonbeam",
+        "url": "https://moonbeam.subscan.io/assets/66249247788835743307843320271452141931"
+      }
+    ]
+  },
+  "vKSM": {
+    "id": "vKSM",
+    "apy": "11.63",
+    "apyBase": "11.58",
+    "apyReward": "0.05",
+    "tvl": 212758.57991809817,
+    "tvm": 103280.86403791173,
+    "totalIssuance": 55882.51065013848,
+    "holders": 593,
+    "holdersList": [
+      {
+        "name": "vKSM",
+        "holders": 585,
+        "unique_id": "vKSM",
+        "network": "bifrost-kusama",
+        "url": "https://bifrost-kusama-subscan.bifrost.io"
+      },
+      {
+        "name": "vKSM",
+        "holders": 8,
+        "unique_id": "standard_assets/264344629840762281112027368930249420542",
+        "network": "moonriver",
+        "url": "https://moonriver.subscan.io/assets/264344629840762281112027368930249420542"
+      }
+    ]
+  },
+  "vETH": {
+    "id": "vETH",
+    "apy": "2.17",
+    "apyBase": "2.17",
+    "apyReward": "0.00",
+    "tvl": 570826.7632851786,
+    "tvm": 372.4151459678742,
+    "totalIssuance": 321.16336150984165,
+    "holders": 195,
+    "holdersList": [
+      {
+        "name": "vETH",
+        "holders": 17,
+        "network": "Bifrost",
+        "url": "https://bifrost.subscan.io/custom_token?unique_id=asset_registry%2F1fb5706275357dd5d75eabcd1891e47717d501e5"
+      },
+      {
+        "name": "vETH",
+        "holders": "126",
+        "network": "vETH 2.0",
+        "url": "https://etherscan.io/token/0x4Bc3263Eb5bb2Ef7Ad9aB6FB68be80E43b43801F"
+      },
+      {
+        "name": "vETH",
+        "holders": 40,
+        "network": "Ethereum",
+        "url": "https://etherscan.io/token/0xc3997ff81f2831929499c4eE4Ee4e0F08F42D4D8#balances"
+      },
+      {
+        "name": "vETH",
+        "holders": 6,
+        "network": "Base",
+        "url": "https://basescan.org/token/0xc3997ff81f2831929499c4eE4Ee4e0F08F42D4D8#balances"
+      },
+      {
+        "name": "vETH",
+        "holders": 2,
+        "network": "Optimism",
+        "url": "https://optimistic.etherscan.io/token/0xc3997ff81f2831929499c4eE4Ee4e0F08F42D4D8#balances"
+      },
+      {
+        "name": "vETH",
+        "holders": 4,
+        "network": "Arbitrum",
+        "url": "https://www.arbiscan.io/token/0xc3997ff81f2831929499c4eE4Ee4e0F08F42D4D8#balances"
+      }
+    ]
+  }
+}
