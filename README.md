@@ -86,7 +86,11 @@ MCP over stateless streamable HTTP (`POST /mcp`). The cache pre-warms
 on boot and revalidates in the background (stale-while-revalidate),
 so requests never pay the ~30s cold upstream fetch once warm.
 
-Deploy-ready for Vercel free tier (`api/index.ts` + `vercel.json`):
+**Live hosted instance: https://vtoken-risk-mcp.vercel.app**
+(status page at `/`, REST under `/v1/`, MCP at `POST /mcp`;
+deployed 2026-12-24, curl-verified).
+
+Deploy your own on Vercel free tier (`api/index.ts` + `vercel.json`):
 import the repo in Vercel and deploy — no env vars required.
 Serverless caveats (cold starts, ephemeral alert store) and the
 durable Node-server setup are in [docs/self-host.md](docs/self-host.md).

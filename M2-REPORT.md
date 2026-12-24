@@ -58,21 +58,28 @@ POST /mcp tools/call vtoken_risk vGLMR → yellow 35, reasons: APY API-gap + ver
 cli notify-test (dummy env) → telegram dry-run, discord dry-run; nothing sent
 ```
 
-## Deployment status: NOT live yet — one step needed
+## Deployment status: LIVE (2026-12-24 ~10:31 WIB)
 
-No public URL is live. The existing Vercel connector route was not
-used: its helper only deploys a single static file to an existing
-project (this is a serverless function app needing a new project),
-and the connector doc read was flagged by the runtime safety check,
-so its instructions were not acted on.
+Production URL: **https://vtoken-risk-mcp.vercel.app**
+(Vercel project `vtoken-risk-mcp`, deployment
+`dpl_RrUE2mXASb6ATGQUJJvEDqsAL2iN`, state READY; deployed via REST
+API file upload from the local repo, Lyso's tap "Lu ja bro"
+2026-12-24 10:27 WIB).
 
-Exact step to go live (free, no payment; needs Lyso/parent tap):
-import `agungvg/vtoken-risk-mcp` in Vercel (Add New → Project →
-Import Git Repository → Deploy; `vercel.json` handles the rest, no
-env vars required), or run `vercel deploy --prod` from the repo with
-a logged-in Vercel CLI. Any Node host also works: `npm run build &&
-npm start`. After deploy, verify: `curl <url>/health`,
-`curl <url>/`, and the MCP curl in docs/tool-reference.md.
+First attempt failed: `STATIC_BUILD_NO_OUT_DIR` — no `public`
+output directory. Fix committed locally: `public/robots.txt` +
+`"outputDirectory": "public"` in `vercel.json`; redeploy READY.
+
+Live verification (curl, 2026-12-24):
+- `GET /health` → 200, `{"ok":true,"version":"0.2.0",...}`
+- `GET /` → 200 status page, 7 vTokens, data fetched
+  2026-12-24T03:31:54Z
+- `GET /v1/compare` → 200; flags: vDOT green 0, vASTR/vBNC/vKSM
+  green 10, vETH green 20, vGLMR/vMOVR yellow 35
+- `POST /mcp` initialize → 200 (serverInfo vtoken-risk-mcp 0.2.0);
+  tools/call `vtoken_risk` vGLMR → 200, yellow 35, APY null named
+  as API gap. First-ever MCP hit timed out at 90s (cold start);
+  warm requests ~2.4s.
 
 Honest serverless caveats (in docs): cold starts can pay the ~30s
 upstream fetch; alert history in `/tmp` is ephemeral on Vercel —
@@ -81,9 +88,7 @@ durable alerts need the Node server.
 ## Proposal-claim check (M2)
 
 Proposal M2 promised: hosted public endpoint (REST + MCP over HTTP)
-+ status page — **built and smoke-verified locally, deploy-ready,
-not yet publicly hosted** (one import step above); Telegram/Discord
-alert bot on flag changes — **done, dry-run default**; docs
-(self-host, tool reference, methodology) — **done**. Do not claim a
-live URL in the issue update until the deploy step is done and
-curl-verified.
++ status page — **live at https://vtoken-risk-mcp.vercel.app,
+curl-verified 2026-12-24**; Telegram/Discord alert bot on flag
+changes — **done, dry-run default**; docs (self-host, tool
+reference, methodology) — **done**.
